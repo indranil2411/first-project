@@ -1,0 +1,1 @@
+export const BACKEND_URL = 'https://backend-ashy-three-25.vercel.app/';
